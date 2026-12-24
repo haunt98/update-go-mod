@@ -8,7 +8,7 @@ require (
 	github.com/make-go-great/color-go v0.7.0
 	github.com/make-go-great/netrc-go v0.0.3
 	github.com/sourcegraph/conc v0.3.0
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/urfave/cli/v3 v3.16.0
 	gitlab.com/gitlab-org/api/client-go v1.46.0
 )
